@@ -1,0 +1,301 @@
+text,sentiment
+I think this product is amazing,positive
+This product looks excellent,positive
+I find the product very wonderful,positive
+The product is really fantastic,positive
+Overall the product seems awesome,positive
+I feel this product is great,positive
+My experience with this product was beautiful,positive
+Everyone says this product is perfect,positive
+I consider this product quite helpful,positive
+This product makes me feel enjoyable,positive
+This movie looks amazing,positive
+I find the movie very excellent,positive
+The movie is really wonderful,positive
+Overall the movie seems fantastic,positive
+I feel this movie is awesome,positive
+My experience with this movie was great,positive
+Everyone says this movie is beautiful,positive
+I consider this movie quite perfect,positive
+This movie makes me feel helpful,positive
+I think this movie is enjoyable,positive
+I find the service very amazing,positive
+The service is really excellent,positive
+Overall the service seems wonderful,positive
+I feel this service is fantastic,positive
+My experience with this service was awesome,positive
+Everyone says this service is great,positive
+I consider this service quite beautiful,positive
+This service makes me feel perfect,positive
+I think this service is helpful,positive
+This service looks enjoyable,positive
+The food is really amazing,positive
+Overall the food seems excellent,positive
+I feel this food is wonderful,positive
+My experience with this food was fantastic,positive
+Everyone says this food is awesome,positive
+I consider this food quite great,positive
+This food makes me feel beautiful,positive
+I think this food is perfect,positive
+This food looks helpful,positive
+I find the food very enjoyable,positive
+Overall the experience seems amazing,positive
+I feel this experience is excellent,positive
+My experience with this experience was wonderful,positive
+Everyone says this experience is fantastic,positive
+I consider this experience quite awesome,positive
+This experience makes me feel great,positive
+I think this experience is beautiful,positive
+This experience looks perfect,positive
+I find the experience very helpful,positive
+The experience is really enjoyable,positive
+I feel this app is amazing,positive
+My experience with this app was excellent,positive
+Everyone says this app is wonderful,positive
+I consider this app quite fantastic,positive
+This app makes me feel awesome,positive
+I think this app is great,positive
+This app looks beautiful,positive
+I find the app very perfect,positive
+The app is really helpful,positive
+Overall the app seems enjoyable,positive
+My experience with this phone was amazing,positive
+Everyone says this phone is excellent,positive
+I consider this phone quite wonderful,positive
+This phone makes me feel fantastic,positive
+I think this phone is awesome,positive
+This phone looks great,positive
+I find the phone very beautiful,positive
+The phone is really perfect,positive
+Overall the phone seems helpful,positive
+I feel this phone is enjoyable,positive
+Everyone says this book is amazing,positive
+I consider this book quite excellent,positive
+This book makes me feel wonderful,positive
+I think this book is fantastic,positive
+This book looks awesome,positive
+I find the book very great,positive
+The book is really beautiful,positive
+Overall the book seems perfect,positive
+I feel this book is helpful,positive
+My experience with this book was enjoyable,positive
+I consider this course quite amazing,positive
+This course makes me feel excellent,positive
+I think this course is wonderful,positive
+This course looks fantastic,positive
+I find the course very awesome,positive
+The course is really great,positive
+Overall the course seems beautiful,positive
+I feel this course is perfect,positive
+My experience with this course was helpful,positive
+Everyone says this course is enjoyable,positive
+This website makes me feel amazing,positive
+I think this website is excellent,positive
+This website looks wonderful,positive
+I find the website very fantastic,positive
+The website is really awesome,positive
+Overall the website seems great,positive
+I feel this website is beautiful,positive
+My experience with this website was perfect,positive
+Everyone says this website is helpful,positive
+I consider this website quite enjoyable,positive
+I think this product is terrible,negative
+This product looks awful,negative
+I find the product very horrible,negative
+The product is really poor,negative
+Overall the product seems disappointing,negative
+I feel this product is bad,negative
+My experience with this product was useless,negative
+Everyone says this product is boring,negative
+I consider this product quite annoying,negative
+This product makes me feel unpleasant,negative
+This movie looks terrible,negative
+I find the movie very awful,negative
+The movie is really horrible,negative
+Overall the movie seems poor,negative
+I feel this movie is disappointing,negative
+My experience with this movie was bad,negative
+Everyone says this movie is useless,negative
+I consider this movie quite boring,negative
+This movie makes me feel annoying,negative
+I think this movie is unpleasant,negative
+I find the service very terrible,negative
+The service is really awful,negative
+Overall the service seems horrible,negative
+I feel this service is poor,negative
+My experience with this service was disappointing,negative
+Everyone says this service is bad,negative
+I consider this service quite useless,negative
+This service makes me feel boring,negative
+I think this service is annoying,negative
+This service looks unpleasant,negative
+The food is really terrible,negative
+Overall the food seems awful,negative
+I feel this food is horrible,negative
+My experience with this food was poor,negative
+Everyone says this food is disappointing,negative
+I consider this food quite bad,negative
+This food makes me feel useless,negative
+I think this food is boring,negative
+This food looks annoying,negative
+I find the food very unpleasant,negative
+Overall the experience seems terrible,negative
+I feel this experience is awful,negative
+My experience with this experience was horrible,negative
+Everyone says this experience is poor,negative
+I consider this experience quite disappointing,negative
+This experience makes me feel bad,negative
+I think this experience is useless,negative
+This experience looks boring,negative
+I find the experience very annoying,negative
+The experience is really unpleasant,negative
+I feel this app is terrible,negative
+My experience with this app was awful,negative
+Everyone says this app is horrible,negative
+I consider this app quite poor,negative
+This app makes me feel disappointing,negative
+I think this app is bad,negative
+This app looks useless,negative
+I find the app very boring,negative
+The app is really annoying,negative
+Overall the app seems unpleasant,negative
+My experience with this phone was terrible,negative
+Everyone says this phone is awful,negative
+I consider this phone quite horrible,negative
+This phone makes me feel poor,negative
+I think this phone is disappointing,negative
+This phone looks bad,negative
+I find the phone very useless,negative
+The phone is really boring,negative
+Overall the phone seems annoying,negative
+I feel this phone is unpleasant,negative
+Everyone says this book is terrible,negative
+I consider this book quite awful,negative
+This book makes me feel horrible,negative
+I think this book is poor,negative
+This book looks disappointing,negative
+I find the book very bad,negative
+The book is really useless,negative
+Overall the book seems boring,negative
+I feel this book is annoying,negative
+My experience with this book was unpleasant,negative
+I consider this course quite terrible,negative
+This course makes me feel awful,negative
+I think this course is horrible,negative
+This course looks poor,negative
+I find the course very disappointing,negative
+The course is really bad,negative
+Overall the course seems useless,negative
+I feel this course is boring,negative
+My experience with this course was annoying,negative
+Everyone says this course is unpleasant,negative
+This website makes me feel terrible,negative
+I think this website is awful,negative
+This website looks horrible,negative
+I find the website very poor,negative
+The website is really disappointing,negative
+Overall the website seems bad,negative
+I feel this website is useless,negative
+My experience with this website was boring,negative
+Everyone says this website is annoying,negative
+I consider this website quite unpleasant,negative
+I think this product is average,neutral
+This product looks ordinary,neutral
+I find the product fairly acceptable,neutral
+The product is quite standard,neutral
+Overall the product seems typical,neutral
+I feel this product is okay,neutral
+My experience with this product was moderate,neutral
+This product appears normal,neutral
+I consider this product usual,neutral
+This product is generally reasonable,neutral
+This movie looks average,neutral
+I find the movie fairly ordinary,neutral
+The movie is quite acceptable,neutral
+Overall the movie seems standard,neutral
+I feel this movie is typical,neutral
+My experience with this movie was okay,neutral
+This movie appears moderate,neutral
+I consider this movie normal,neutral
+This movie is generally usual,neutral
+I think this movie is reasonable,neutral
+I find the service fairly average,neutral
+The service is quite ordinary,neutral
+Overall the service seems acceptable,neutral
+I feel this service is standard,neutral
+My experience with this service was typical,neutral
+This service appears okay,neutral
+I consider this service moderate,neutral
+This service is generally normal,neutral
+I think this service is usual,neutral
+This service looks reasonable,neutral
+The food is quite average,neutral
+Overall the food seems ordinary,neutral
+I feel this food is acceptable,neutral
+My experience with this food was standard,neutral
+This food appears typical,neutral
+I consider this food okay,neutral
+This food is generally moderate,neutral
+I think this food is normal,neutral
+This food looks usual,neutral
+I find the food fairly reasonable,neutral
+Overall the experience seems average,neutral
+I feel this experience is ordinary,neutral
+My experience with this experience was acceptable,neutral
+This experience appears standard,neutral
+I consider this experience typical,neutral
+This experience is generally okay,neutral
+I think this experience is moderate,neutral
+This experience looks normal,neutral
+I find the experience fairly usual,neutral
+The experience is quite reasonable,neutral
+I feel this app is average,neutral
+My experience with this app was ordinary,neutral
+This app appears acceptable,neutral
+I consider this app standard,neutral
+This app is generally typical,neutral
+I think this app is okay,neutral
+This app looks moderate,neutral
+I find the app fairly normal,neutral
+The app is quite usual,neutral
+Overall the app seems reasonable,neutral
+My experience with this phone was average,neutral
+This phone appears ordinary,neutral
+I consider this phone acceptable,neutral
+This phone is generally standard,neutral
+I think this phone is typical,neutral
+This phone looks okay,neutral
+I find the phone fairly moderate,neutral
+The phone is quite normal,neutral
+Overall the phone seems usual,neutral
+I feel this phone is reasonable,neutral
+This book appears average,neutral
+I consider this book ordinary,neutral
+This book is generally acceptable,neutral
+I think this book is standard,neutral
+This book looks typical,neutral
+I find the book fairly okay,neutral
+The book is quite moderate,neutral
+Overall the book seems normal,neutral
+I feel this book is usual,neutral
+My experience with this book was reasonable,neutral
+I consider this course average,neutral
+This course is generally ordinary,neutral
+I think this course is acceptable,neutral
+This course looks standard,neutral
+I find the course fairly typical,neutral
+The course is quite okay,neutral
+Overall the course seems moderate,neutral
+I feel this course is normal,neutral
+My experience with this course was usual,neutral
+This course appears reasonable,neutral
+This website is generally average,neutral
+I think this website is ordinary,neutral
+This website looks acceptable,neutral
+I find the website fairly standard,neutral
+The website is quite typical,neutral
+Overall the website seems okay,neutral
+I feel this website is moderate,neutral
+My experience with this website was normal,neutral
+This website appears usual,neutral
+I consider this website reasonable,neutral
